@@ -1,6 +1,6 @@
 # FrameKit Lab
 
-Zero-dependency open-source libraries for deterministic 2D motion graphics timing, frame/timecode math, and video script pacing utilities.
+Zero-dependency open-source libraries for deterministic 2D motion graphics timing, frame/timecode math, video script pacing, and static WebView archive validation utilities.
 
 ## `motion-easing-kit` Package Matrix
 
@@ -32,10 +32,19 @@ Zero-dependency Live2D Cubism PSD layer hierarchy, `_L`/`_R` symmetry pairing, a
 | --- | --- | --- | --- | --- |
 | **Rust** | `live2d-psd-lint` | [docs.rs](https://docs.rs/live2d-psd-lint/latest/live2d_psd_lint/) · [crates.io](https://crates.io/crates/live2d-psd-lint) | [live2d-psd-lint-rs](https://github.com/framekit-lab/live2d-psd-lint-rs) | [deps.dev](https://deps.dev/cargo/live2d-psd-lint) |
 
+## `webview-zip-lint` Package Matrix
+
+Zero-dependency pre-package linter for static web ZIP archives (`dist/`, `build/`, `out/`) embedded in offline Android WebView containers (`WebViewAssetLoader`):
+
+| Ecosystem | Package | Registry Page | Source Repository | Metadata / Mirror |
+| --- | --- | --- | --- | --- |
+| **Rust** | `webview-zip-lint` | [docs.rs](https://docs.rs/webview-zip-lint/latest/webview_zip_lint/) · [crates.io](https://crates.io/crates/webview-zip-lint) | [webview-zip-lint-rs](https://github.com/framekit-lab/webview-zip-lint-rs) | [deps.dev](https://deps.dev/cargo/webview-zip-lint) |
+
 ## Online References
 
 - Browser-based 2D motion graphics & MP4 export: [MotionClip AI](https://motionclipai.com/)
 - Long-form 16:9 faceless YouTube video maker: [SagaCut](https://sagacut.com/)
+- Static ZIP & HTTPS website to signed Android APK packager: [WrapMyWeb ZIP to APK](https://wrapmyweb.com/zip-to-apk) · [Website to APK](https://wrapmyweb.com/website-to-apk)
 - Automated 17-layer Live2D PSD splitting & 2D VTuber studio: [MakeVTuber Live2D Layer Splitter](https://makevtuber.com/live2d-layer-splitter)
 
 ## License
