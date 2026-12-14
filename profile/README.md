@@ -24,10 +24,19 @@ Zero-dependency long-form narration script timing, WPM speech duration estimatio
 | **D (DUB)** | `script-pacing-kit` | [code.dlang.org](https://code.dlang.org/packages/script-pacing-kit) | [script-pacing-kit-d](https://github.com/framekit-lab/script-pacing-kit-d) | — |
 | **Lua** | `script-pacing-kit` | [LuaRocks](https://luarocks.org/modules/peternil90/script-pacing-kit) | [script-pacing-kit-lua](https://github.com/framekit-lab/script-pacing-kit-lua) | — |
 
+## `live2d-psd-lint` Package Matrix
+
+Zero-dependency Live2D Cubism PSD layer hierarchy, `_L`/`_R` symmetry pairing, and rig-readiness linting utilities:
+
+| Ecosystem | Package | Registry Page | Source Repository | Metadata / Mirror |
+| --- | --- | --- | --- | --- |
+| **Rust** | `live2d-psd-lint` | [docs.rs](https://docs.rs/live2d-psd-lint/latest/live2d_psd_lint/) · [crates.io](https://crates.io/crates/live2d-psd-lint) | [live2d-psd-lint-rs](https://github.com/framekit-lab/live2d-psd-lint-rs) | [deps.dev](https://deps.dev/cargo/live2d-psd-lint) |
+
 ## Online References
 
 - Browser-based 2D motion graphics & MP4 export: [MotionClip AI](https://motionclipai.com/)
 - Long-form 16:9 faceless YouTube video maker: [SagaCut](https://sagacut.com/)
+- Automated 17-layer Live2D PSD splitting & 2D VTuber studio: [MakeVTuber Live2D Layer Splitter](https://makevtuber.com/live2d-layer-splitter)
 
 ## License
 
