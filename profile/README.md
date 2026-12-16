@@ -40,6 +40,7 @@ Zero-dependency pre-package linter for static web ZIP archives (`dist/`, `build/
 | --- | --- | --- | --- | --- |
 | **Rust** | `webview-zip-lint` | [docs.rs](https://docs.rs/webview-zip-lint/latest/webview_zip_lint/) · [crates.io](https://crates.io/crates/webview-zip-lint) | [webview-zip-lint-rs](https://github.com/framekit-lab/webview-zip-lint-rs) | [deps.dev](https://deps.dev/cargo/webview-zip-lint) |
 | **D (DUB)** | `webview-zip-lint` | [code.dlang.org](https://code.dlang.org/packages/webview-zip-lint) | [webview-zip-lint-d](https://github.com/framekit-lab/webview-zip-lint-d) | — |
+| **Clojure** | `net.clojars.framekit/webview-zip-lint` | [Clojars](https://clojars.org/net.clojars.framekit/webview-zip-lint) | [webview-zip-lint-clj](https://github.com/framekit-lab/webview-zip-lint-clj) | — |
 
 ## Online References
 
