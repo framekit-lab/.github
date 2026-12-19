@@ -32,6 +32,7 @@ Zero-dependency Live2D Cubism PSD layer hierarchy, `_L`/`_R` symmetry pairing, a
 | --- | --- | --- | --- | --- |
 | **Rust** | `live2d-psd-lint` | [docs.rs](https://docs.rs/live2d-psd-lint/latest/live2d_psd_lint/) · [crates.io](https://crates.io/crates/live2d-psd-lint) | [live2d-psd-lint-rs](https://github.com/framekit-lab/live2d-psd-lint-rs) | [deps.dev](https://deps.dev/cargo/live2d-psd-lint) |
 | **D (DUB)** | `live2d-psd-lint` | [code.dlang.org](https://code.dlang.org/packages/live2d-psd-lint) | [live2d-psd-lint-d](https://github.com/framekit-lab/live2d-psd-lint-d) | — |
+| **Clojure** | `net.clojars.framekit/live2d-psd-lint` | [Clojars](https://clojars.org/net.clojars.framekit/live2d-psd-lint) | [live2d-psd-lint-clj](https://github.com/framekit-lab/live2d-psd-lint-clj) | — |
 
 ## `webview-zip-lint` Package Matrix
 
